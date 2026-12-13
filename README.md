@@ -8,9 +8,9 @@
 
 README LANGUAGES [ [**English**](README.md) | [中文](README_CN.md)  ]
 
-![CodeSize](https://img.shields.io/github/languages/code-size/ArtformGames/TempFlight)
-[![Download](https://img.shields.io/github/downloads/ArtformGames/TempFlight/total)](https://github.com/ArtformGames/TempFlight/releases)
-[![Java CI with Maven](https://github.com/ArtformGames/TempFlight/actions/workflows/maven.yml/badge.svg?branch=master)](https://github.com/ArtformGames//actions/workflows/maven.yml)
+![CodeSize](https://img.shields.io/github/languages/code-size/EashweaverGames/TempFlight)
+[![Download](https://img.shields.io/github/downloads/EashweaverGames/TempFlight/total)](https://github.com/EashweaverGames/TempFlight/releases)
+[![Java CI with Maven](https://github.com/EashweaverGames/TempFlight/actions/workflows/maven.yml/badge.svg?branch=master)](https://github.com/EashweaverGames/TempFlight/actions/workflows/maven.yml)
 ![Support](https://img.shields.io/badge/Minecraft-Java%201.16--Latest-green)
 
 # **TempFlight**
@@ -24,11 +24,11 @@ Allows players to temporarily fly.
 
 ## Dependencies
 
-- **[Necessary]** Develop based on [ArtCore](https://github.com/ArtformGames/ArtCore) .
+- **[Necessary]** Develop based on [ArtCore](https://github.com/EashweaverGames/ArtCore) .
 - **[Recommend]** Placeholders based on [PlaceholderAPI](https://www.spigotmc.org/resources/6245/) .
 
 For development dependencies, please
-see  [Dependencies](https://github.com/ArtformGames/TempFlight/network/dependencies) .
+see  [Dependencies](https://github.com/EashweaverGames/TempFlight/network/dependencies) .
 
 ## Commands
 
@@ -75,11 +75,11 @@ The source code of this project adopts the [GNU General Public License v3.0](htt
 
 ## Supports
 
-This project is mainly developed by the [Artfrom Games](https://github.com/ArtformGames/) .
+This project is mainly developed by the [Eashweaver Games](https://github.com/EashweaverGames/) .
 
-<img src="https://raw.githubusercontent.com/ArtformGames/.github/master/logo/logo_full.svg" width="317px" height="117px" alt="ArtformGames">
+<img src="https://raw.githubusercontent.com/EashweaverGames/.github/master/logo/logo_full.svg" width="317px" height="117px" alt="EashweaverGames">
 
 Many thanks to Jetbrains for kindly providing a license for us to work on this and other open-source projects.  
 
-[![](https://resources.jetbrains.com/storage/products/company/brand/logos/jb_beam.svg)](https://www.jetbrains.com/?from=https://github.com/ArtformGames/TempFlight)
+[![](https://resources.jetbrains.com/storage/products/company/brand/logos/jb_beam.svg)](https://www.jetbrains.com/?from=https://github.com/EashweaverGames/TempFlight)
 

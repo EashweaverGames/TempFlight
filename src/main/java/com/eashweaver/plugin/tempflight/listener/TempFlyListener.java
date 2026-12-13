@@ -1,8 +1,8 @@
-package com.artformgames.plugin.tempflight.listener;
+package com.eashweaver.plugin.tempflight.listener;
 
-import com.artformgames.core.ArtCore;
-import com.artformgames.plugin.tempflight.conf.PluginMessages;
-import com.artformgames.plugin.tempflight.user.FlightAccount;
+import com.eashweaver.core.ArtCore;
+import com.eashweaver.plugin.tempflight.conf.PluginMessages;
+import com.eashweaver.plugin.tempflight.user.FlightAccount;
 import org.bukkit.GameMode;
 import org.bukkit.event.EventHandler;
 import org.bukkit.event.Listener;

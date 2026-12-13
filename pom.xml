@@ -13,7 +13,7 @@
         <project.package>${project.groupId}.plugin.${project.artifactId}</project.package>
         <deps.core.version>1.1.1</deps.core.version>
     </properties>
-    <groupId>com.artformgames</groupId>
+    <groupId>com.eashweaver</groupId>
     <artifactId>tempflight</artifactId>
     <version>1.0.0</version>
 
@@ -21,7 +21,7 @@
     <description>
 
     </description>
-    <url>https://github.com/ArtformGames/TempFlight</url>
+    <url>https://github.com/EashweaverGames/TempFlight</url>
 
     <developers>
         <developer>
@@ -37,8 +37,8 @@
     </developers>
 
     <organization>
-        <name>Artform Games</name>
-        <url>https://github.com/ArtformGames</url>
+        <name>Eashweaver Games</name>
+        <url>https://github.com/EashweaverGames</url>
     </organization>
 
     <licenses>
@@ -50,24 +50,42 @@
 
     <ciManagement>
         <system>GitHub Actions</system>
-        <url>https://github.com/ArtformGames/TempFlight/actions/workflows/maven.yml</url>
+        <url>https://github.com/EashweaverGames/TempFlight/actions/workflows/maven.yml</url>
     </ciManagement>
 
     <distributionManagement>
-        <downloadUrl>https://github.com/ArtformGames/TempFlight/releases</downloadUrl>
+        <downloadUrl>https://github.com/EashweaverGames/TempFlight/releases</downloadUrl>
         <repository>
             <id>github</id>
             <name>GitHub Packages</name>
-            <url>https://maven.pkg.github.com/ArtformGames/TempFlight</url>
+            <url>https://maven.pkg.github.com/eashweavergames/TempFlight</url>
         </repository>
         <snapshotRepository>
             <id>github</id>
             <name>GitHub Packages</name>
-            <url>https://maven.pkg.github.com/ArtformGames/TempFlight</url>
+            <url>https://maven.pkg.github.com/eashweavergames/TempFlight</url>
         </snapshotRepository>
     </distributionManagement>
 
     <repositories>
+
+        <repository>
+            <id>central</id>
+            <url>https://repo.maven.apache.org/maven2/</url>
+            <snapshots><enabled>false</enabled></snapshots>
+        </repository>
+
+        <repository>
+            <id>spigot-repo</id>
+            <url>https://hub.spigotmc.org/nexus/content/repositories/snapshots/</url>
+            <releases><enabled>false</enabled></releases>
+        </repository>
+
+        <repository>
+            <id>placeholderapi</id>
+            <url>https://repo.extendedclip.com/releases/</url>
+            <snapshots><enabled>false</enabled></snapshots>
+        </repository>
 
         <repository>
             <id>sonatype-snapshots</id>
@@ -80,7 +98,7 @@
 
         <repository>
             <id>github</id>
-            <url>https://maven.pkg.github.com/ArtformGames/ArtCore</url>
+            <url>https://maven.pkg.github.com/eashweavergames/ArtCore</url>
             <snapshots>
                 <enabled>true</enabled>
             </snapshots>
@@ -93,7 +111,7 @@
 
         <repository>
             <id>papermc</id>
-            <url>https://papermc.io/repo/repository/maven-public/</url>
+            <url>https://repo.papermc.io/repository/maven-public/</url>
         </repository>
 
         <repository>
@@ -113,7 +131,7 @@
         </dependency>
 
         <dependency>
-            <groupId>com.artformgames</groupId>
+            <groupId>com.eashweaver</groupId>
             <artifactId>artcore-api</artifactId>
             <version>${deps.core.version}</version>
             <scope>provided</scope>

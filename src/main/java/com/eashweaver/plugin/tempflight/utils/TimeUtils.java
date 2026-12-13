@@ -1,4 +1,4 @@
-package com.artformgames.plugin.tempflight.utils;
+package com.eashweaver.plugin.tempflight.utils;
 
 import java.time.Duration;
 import java.util.regex.Matcher;

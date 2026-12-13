@@ -1,4 +1,4 @@
-import com.artformgames.plugin.tempflight.utils.TimeUtils;
+import com.eashweaver.plugin.tempflight.utils.TimeUtils;
 import org.junit.Test;
 
 public class DurationTest {

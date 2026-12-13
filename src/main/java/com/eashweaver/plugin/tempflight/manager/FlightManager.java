@@ -1,10 +1,10 @@
-package com.artformgames.plugin.tempflight.manager;
+package com.eashweaver.plugin.tempflight.manager;
 
-import com.artformgames.core.ArtCore;
-import com.artformgames.plugin.tempflight.Main;
-import com.artformgames.plugin.tempflight.conf.PluginConfig;
-import com.artformgames.plugin.tempflight.conf.PluginMessages;
-import com.artformgames.plugin.tempflight.user.FlightAccount;
+import com.eashweaver.core.ArtCore;
+import com.eashweaver.plugin.tempflight.Main;
+import com.eashweaver.plugin.tempflight.conf.PluginConfig;
+import com.eashweaver.plugin.tempflight.conf.PluginMessages;
+import com.eashweaver.plugin.tempflight.user.FlightAccount;
 import org.bukkit.Bukkit;
 import org.bukkit.entity.Player;
 import org.bukkit.scheduler.BukkitRunnable;

@@ -1,8 +1,8 @@
-package com.artformgames.plugin.tempflight.user;
+package com.eashweaver.plugin.tempflight.user;
 
-import com.artformgames.core.user.User;
-import com.artformgames.core.user.handler.AbstractUserHandler;
-import com.artformgames.core.user.handler.UserHandler;
+import com.eashweaver.core.user.User;
+import com.eashweaver.core.user.handler.AbstractUserHandler;
+import com.eashweaver.core.user.handler.UserHandler;
 import org.bukkit.Location;
 import org.jetbrains.annotations.Nullable;
 

@@ -1,11 +1,11 @@
-package com.artformgames.plugin.tempflight.command;
+package com.eashweaver.plugin.tempflight.command;
 
-import com.artformgames.core.ArtCore;
-import com.artformgames.core.utils.TimeStringUtils;
-import com.artformgames.plugin.tempflight.Main;
-import com.artformgames.plugin.tempflight.conf.PluginMessages;
-import com.artformgames.plugin.tempflight.manager.FlightManager;
-import com.artformgames.plugin.tempflight.user.FlightAccount;
+import com.eashweaver.core.ArtCore;
+import com.eashweaver.core.utils.TimeStringUtils;
+import com.eashweaver.plugin.tempflight.Main;
+import com.eashweaver.plugin.tempflight.conf.PluginMessages;
+import com.eashweaver.plugin.tempflight.manager.FlightManager;
+import com.eashweaver.plugin.tempflight.user.FlightAccount;
 import dev.rollczi.litecommands.annotations.argument.Arg;
 import dev.rollczi.litecommands.annotations.command.Command;
 import dev.rollczi.litecommands.annotations.context.Context;

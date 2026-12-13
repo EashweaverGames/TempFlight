@@ -6,7 +6,7 @@ description: ${project.description}
 website: ${project.url}
 
 authors:
-  - ArtformGames
+  - EashweaverGames
 
 api-version: 1.16
 

@@ -1,4 +1,4 @@
-package com.artformgames.plugin.tempflight.conf;
+package com.eashweaver.plugin.tempflight.conf;
 
 import cc.carm.lib.configuration.core.Configuration;
 import cc.carm.lib.configuration.core.annotation.HeaderComment;

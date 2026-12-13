@@ -1,7 +1,7 @@
-package com.artformgames.plugin.tempflight.conf;
+package com.eashweaver.plugin.tempflight.conf;
 
 import cc.carm.lib.mineconfiguration.bukkit.value.ConfiguredMessageList;
-import com.artformgames.core.conf.Messages;
+import com.eashweaver.core.conf.Messages;
 import net.md_5.bungee.api.chat.BaseComponent;
 
 public interface PluginMessages extends Messages {

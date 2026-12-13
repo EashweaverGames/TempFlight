@@ -19,8 +19,20 @@ jobs:
         uses: actions/setup-java@v6
         with:
           java-version: '18'
-          distribution: 'adopt'
+          distribution: 'temurin'
           cache: maven
+
+      # Build the renamed API from the matching source revision before its first package release.
+      - name: Check out ArtCore 1.1.1
+        uses: actions/checkout@v7
+        with:
+          repository: EashweaverGames/ArtCore
+          ref: 3e1e524e67f96f96aeeb2e4e07d7a2aab8520871
+          path: .upstream/ArtCore
+          persist-credentials: false
+
+      - name: Install artcore-api
+        run: mvn -B -ntp -f .upstream/ArtCore/pom.xml -pl :artcore-api -am install -DskipTests
 
       - name: "Package"
         run: mvn -B package --file pom.xml

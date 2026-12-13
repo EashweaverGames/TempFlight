@@ -1,15 +1,15 @@
-package com.artformgames.plugin.tempflight;
+package com.eashweaver.plugin.tempflight;
 
 import cc.carm.lib.easyplugin.EasyPlugin;
 import cc.carm.lib.easyplugin.i18n.EasyPluginMessageProvider;
 import cc.carm.lib.mineconfiguration.bukkit.MineConfiguration;
-import com.artformgames.core.ArtCore;
-import com.artformgames.core.utils.GHUpdateChecker;
-import com.artformgames.plugin.tempflight.command.TempFlightCommands;
-import com.artformgames.plugin.tempflight.conf.PluginConfig;
-import com.artformgames.plugin.tempflight.conf.PluginMessages;
-import com.artformgames.plugin.tempflight.listener.TempFlyListener;
-import com.artformgames.plugin.tempflight.manager.FlightManager;
+import com.eashweaver.core.ArtCore;
+import com.eashweaver.core.utils.GHUpdateChecker;
+import com.eashweaver.plugin.tempflight.command.TempFlightCommands;
+import com.eashweaver.plugin.tempflight.conf.PluginConfig;
+import com.eashweaver.plugin.tempflight.conf.PluginMessages;
+import com.eashweaver.plugin.tempflight.listener.TempFlyListener;
+import com.eashweaver.plugin.tempflight.manager.FlightManager;
 import dev.rollczi.litecommands.LiteCommands;
 import org.bstats.bukkit.Metrics;
 
